@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bus Ticket Booking System</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">BusBooking</div>
+    <nav id="nav-links">
+      <a href="#" id="login-link">Login / Register</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Book Your Bus Tickets <br><span>Quick & Easy</span></h1>
+      <p>Search available routes and secure your seat in just a few clicks.</p>
+      <div class="search-box">
+        <input type="text" id="search-source" placeholder="From... (e.g. New York)">
+        <input type="text" id="search-dest" placeholder="To... (e.g. Boston)">
+        <button id="search-btn">Search Buses</button>
+      </div>
+    </section>
+
+    <section id="results-section" class="hidden">
+      <h2>Available Buses</h2>
+      <div id="bus-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
